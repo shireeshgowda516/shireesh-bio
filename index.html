@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shireesh Gowda N | Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <div class="progress-track"><div class="progress-fill"></div></div>
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand"><span class="brand-mark">SG</span>SHIREESH GOWDA N</a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Overview</a>
+        <a href="resume.html">Resume (P.1)</a>
+        <a href="resume-page2.html">Resume (P.2)</a>
+        <a href="biodata.html">Bio-Data</a>
+        <button id="theme-toggle" type="button">Dark Mode</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="hero-editorial reveal">
+      <div class="portrait-frame">
+        <img src="shireesh-profile.jpg" alt="Shireesh Gowda N" class="portrait-img">
+      </div>
+      <div>
+        <span class="eyebrow">B.E. CSE · CMR Institute of Technology</span>
+        <h1>Shireesh Gowda N</h1>
+        <p class="lead">
+          Aspiring Software Engineer with strong foundations in Python, Java, C++, Data Structures,
+          Algorithms, and DBMS—designing and deploying full-stack web apps, ML pipelines, and
+          hardware-integrated systems.
+        </p>
+
+        <div class="stats-strip">
+          <div class="stat-box">
+            <div class="stat-value">6.9</div>
+            <div class="stat-label">CGPA (2028 Batch)</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value">3</div>
+            <div class="stat-label">Core Engineering Builds</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value">1</div>
+            <div class="stat-label">Solar Rail Patent</div>
+          </div>
+        </div>
+
+        <div class="btn-group">
+          <a href="resume.html" class="btn btn-primary">Open Multi-Page Resume</a>
+          <a href="biodata.html" class="btn btn-ghost">Bio-Data</a>
+          <button type="button" class="btn btn-ghost copy-btn" data-copy="shireesh.cse24@cmrit.ac.in">Copy College Email</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="reveal">
+      <div class="section-head">
+        <h2 class="section-title"><span class="section-num">01</span> Proficiency Snapshot</h2>
+        <span class="meta">Animated jQuery skill meters</span>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="skill-row">
+            <div class="skill-meta"><span>Python, Flask &amp; ML (Scikit-learn / NLTK)</span><span>88%</span></div>
+            <div class="meter"><div class="meter-fill" data-level="88"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-meta"><span>Java &amp; C / C++ (DSA &amp; OOP)</span><span>85%</span></div>
+            <div class="meter"><div class="meter-fill" data-level="85"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-meta"><span>SQL, MySQL &amp; MongoDB</span><span>84%</span></div>
+            <div class="meter"><div class="meter-fill" data-level="84"></div></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Quick Bio-Data</h3>
+          <p class="meta" style="margin-bottom:10px;">Bengaluru Rural – 560067 · DOB: 09/08/2006</p>
+          <p>Languages: English, Kannada · Sports: Football · Interests: Playing football &amp; Esports Gaming.</p>
+          <div class="btn-group">
+            <a href="resume-page2.html" class="btn btn-ghost">Certifications &amp; Patent</a>
+            <button type="button" class="btn btn-ghost copy-btn" data-copy="shireeshgowda516@gmail.com">Copy Personal Email</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast"></div>
+  <footer><div class="container">Shireesh Gowda N · Multi-Page Resume &amp; Bio-Data</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
