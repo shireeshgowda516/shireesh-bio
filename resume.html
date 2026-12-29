@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume (Page 1) | Shireesh Gowda N</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <div class="progress-track"><div class="progress-fill"></div></div>
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand"><span class="brand-mark">SG</span>SHIREESH GOWDA N</a>
+      <div class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="resume.html" class="active">Resume (P.1)</a>
+        <a href="resume-page2.html">Resume (P.2)</a>
+        <a href="biodata.html">Bio-Data</a>
+        <button id="theme-toggle" type="button">Dark Mode</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero-editorial reveal" style="padding:36px 0 28px; grid-template-columns:110px 1fr; gap:24px;">
+      <div class="portrait-frame" style="padding:4px; border-radius:16px;">
+        <img src="shireesh-profile.jpg" alt="Shireesh Gowda N" class="portrait-img" style="border-radius:12px;">
+      </div>
+      <div>
+        <span class="eyebrow">Resume · Page 1 of 2</span>
+        <h1 style="font-size:2rem;">Shireesh Gowda N</h1>
+        <p class="meta">
+          +91 7259417318 · shireesh.cse24@cmrit.ac.in · shireeshgowda516@gmail.com
+        </p>
+        <div class="btn-group" style="margin-top:12px;">
+          <button onclick="window.print()" class="btn btn-primary" type="button">Print / Save PDF</button>
+          <a href="resume-page2.html" class="btn btn-ghost">Next: Page 2 →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <h2 class="section-title"><span class="section-num">01</span> Career Objective</h2>
+      <div class="card">
+        <p>
+          Aspiring Software Engineer with strong foundations in Python, Java, C++, Data Structures,
+          Algorithms, and DBMS. Proven ability to design and deploy full-stack web applications,
+          machine learning pipelines, and hardware-integrated systems.
+        </p>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <h2 class="section-title"><span class="section-num">02</span> Academic Qualification</h2>
+      <table class="data-table">
+        <tr><th>B.E. — Computer Science &amp; Engineering</th><td>CMR Institute of Technology, Bengaluru · CGPA: 6.9 (2028, pursuing)</td></tr>
+        <tr><th>12th Grade — Science</th><td>Deeksha PU College, Bengaluru · 70% (2024)</td></tr>
+        <tr><th>10th Grade</th><td>DPS School, Bengaluru · 70% (2022)</td></tr>
+      </table>
+    </section>
+
+    <section class="reveal">
+      <div class="section-head">
+        <h2 class="section-title"><span class="section-num">03</span> Projects</h2>
+        <div class="btn-group" style="margin-top:0;">
+          <button type="button" class="btn btn-ghost filter-chip active" data-filter="all">All</button>
+          <button type="button" class="btn btn-ghost filter-chip" data-filter="ml-fullstack">ML &amp; Full-Stack</button>
+          <button type="button" class="btn btn-ghost filter-chip" data-filter="embedded">Embedded / IoT</button>
+        </div>
+      </div>
+
+      <div class="card project-card" data-category="embedded">
+        <div class="project-top">
+          <div>
+            <h3>Car Parking Allotment System</h3>
+            <p class="meta">C/C++, Arduino IDE, IR Sensors, Servo Motors, LCD Display, Embedded C</p>
+          </div>
+          <span class="toggle-sign">+</span>
+        </div>
+        <div class="project-body">
+          <ul>
+            <li>Automated slot detection, vehicle entry-exit control, and live I2C LCD occupancy guidance.</li>
+            <li>Servo gate control triggered upon IR detection and slot availability verification.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card project-card" data-category="ml-fullstack">
+        <div class="project-top">
+          <div>
+            <h3>Fake News Detection System</h3>
+            <p class="meta">Python, Flask, Scikit-learn, NLTK, MySQL, SQL, HTML, CSS, JavaScript</p>
+          </div>
+          <span class="toggle-sign">+</span>
+        </div>
+        <div class="project-body">
+          <ul>
+            <li>NLP preprocessing and TF-IDF feature extraction with supervised models to classify articles in real time.</li>
+            <li>MySQL database for articles, confidence scores, credibility records, feedback logs, and audit analytics.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card project-card" data-category="ml-fullstack">
+        <div class="project-top">
+          <div>
+            <h3>Hardware Stock Management System</h3>
+            <p class="meta">Python, Flask, MySQL, SQL, HTML, CSS, JavaScript, JSON</p>
+          </div>
+          <span class="toggle-sign">+</span>
+        </div>
+        <div class="project-body">
+          <ul>
+            <li>Real-time inventory, supplier records, stock movement logs, role-based access, and low-stock alerts.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="pager-bar">
+      <span class="meta">Resume Page 1 of 2</span>
+      <a href="resume-page2.html" class="btn btn-primary">Continue to Page 2 →</a>
+    </div>
+  </main>
+
+  <div class="toast"></div>
+  <footer><div class="container">Shireesh Gowda N · Resume Page 1</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
