@@ -1,6 +1,5 @@
 $(document).ready(function () {
   const STORAGE_KEY_THEME = "shireesh_theme";
-  const STORAGE_KEY_PHOTO = "shireesh_profile_photo";
 
   function showToast(message) {
     $(".toast")
@@ -11,7 +10,7 @@ $(document).ready(function () {
       .fadeOut(300);
   }
 
-  // Persistent dark mode
+  // Persistent dark mode across all pages
   if (localStorage.getItem(STORAGE_KEY_THEME) === "dark") {
     $("body").addClass("dark-mode");
     $("#theme-toggle").text("Light Mode");
@@ -24,66 +23,16 @@ $(document).ready(function () {
     localStorage.setItem(STORAGE_KEY_THEME, isDark ? "dark" : "light");
   });
 
-  // Apply uploaded portrait across all pages if present, else fallback to repo file
-  const savedPhoto = localStorage.getItem(STORAGE_KEY_PHOTO);
-  if (savedPhoto) {
-    $(".portrait-img").attr("src", savedPhoto);
-  }
-
-  $(".portrait-img").on("error", function () {
-    if (!$(this).data("fallback-applied")) {
-      $(this).data("fallback-applied", true);
-      $(this).attr("src", "shireesh-profile.jpg");
-    }
-  });
-
-  // Client-side image upload & preview
-  $(".photo-input").on("change", function (e) {
-    const file = e.target.files && e.target.files[0];
-    if (!file) return;
-
-    if (!file.type.startsWith("image/")) {
-      showToast("Please select a valid image file.");
-      return;
-    }
-
-    if (file.size > 3 * 1024 * 1024) {
-      showToast("Choose an image under 3 MB for browser storage.");
-      return;
-    }
-
-    const reader = new FileReader();
-    reader.onload = function (event) {
-      const dataUrl = event.target.result;
-      try {
-        localStorage.setItem(STORAGE_KEY_PHOTO, dataUrl);
-      } catch (err) {
-        showToast("Preview loaded (storage quota reached for saving).");
-      }
-      $(".portrait-img").data("fallback-applied", false).attr("src", dataUrl);
-      showToast("Profile photo updated.");
-    };
-    reader.readAsDataURL(file);
-  });
-
-  // Staggered section reveal + skill meters
-  $(".reveal").each(function (i) {
-    $(this)
-      .delay(110 * i)
-      .fadeIn(460, function () {
-        $(this)
-          .find(".meter-fill")
-          .each(function () {
-            const target = $(this).data("level");
-            $(this).css("width", target + "%");
-          });
-      });
+  // Animate skill meters
+  $(".meter-fill").each(function () {
+    const target = $(this).data("level");
+    $(this).css("width", target + "%");
   });
 
   // Reading progress hairline
   $(window).on("scroll", function () {
     const scrollTop = $(window).scrollTop();
-    const docHeight = $(document).height() -$(window).height();
+    const docHeight = $(document).height() - $(window).height();
     const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
     $(".progress-fill").css("width", pct + "%");
   });
