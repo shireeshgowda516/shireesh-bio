@@ -170,27 +170,6 @@ a:hover {
   background: #f5edd6;
 }
 
-.upload-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 10px;
-  padding: 7px 12px;
-  border-radius: 10px;
-  border: 1px dashed var(--accent);
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-size: 0.82rem;
-  font-weight: 700;
-  cursor: pointer;
-  width: 100%;
-  justify-content: center;
-}
-
-.upload-label input[type="file"] {
-  display: none;
-}
-
 .eyebrow {
   display: inline-block;
   font-size: 0.78rem;
@@ -446,10 +425,6 @@ section {
   box-shadow: var(--shadow);
 }
 
-.reveal {
-  display: none;
-}
-
 footer {
   border-top: 1px solid var(--border);
   padding: 24px 0;
@@ -477,7 +452,7 @@ footer {
 }
 
 @media print {
-  .navbar, .progress-track, .btn-group, .pager-bar, .toast, .upload-label, #theme-toggle, footer {
+  .navbar, .progress-track, .btn-group, .pager-bar, .toast, #theme-toggle, footer {
     display: none !important;
   }
   .project-body {
